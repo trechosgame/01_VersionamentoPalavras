@@ -1,5 +1,5 @@
 # 01_VersionamentoPalavras
- - Neste versionamento foram concluidas as vídeos aulas do 01 ao 06, sem erros nos códigos em csharp
+ - Neste versionamento do jogo palvras, uma adaptação do foram concluidas as vídeos aulas do 01 ao 06, sem erros nos códigos em csharp
 
 # CÓDIGO FONTE:
 - 1 https://www.youtube.com/watch?v=AAGuuSVBk8M&list=PLJLLSehgFnspMBk7VaLI18Digsj2xuMhT&index=1
